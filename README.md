@@ -1,16 +1,50 @@
-# 🎬 YouTube & Bilibili 播放清單 / 收藏夾 AI 分類器
+<p align="center">
+  <img src="icons/icon128.png" alt="YouTube & Bilibili AI Playlist Classifier icon" width="88" />
+</p>
 
-[![Manifest V3](https://img.shields.io/badge/Chrome%20Extension-Manifest%20V3-blue.svg)](https://developer.chrome.com/docs/extensions/mv3/intro/)
-[![Platforms](https://img.shields.io/badge/Platform-YouTube%20%7C%20Bilibili-critical.svg)](#)
-[![Google Gemini](https://img.shields.io/badge/AI-Google%20Gemini-orange.svg)](https://ai.google.dev/)
-[![OpenAI](https://img.shields.io/badge/AI-OpenAI%20GPT--4o-green.svg)](https://openai.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+<h1 align="center">YouTube &amp; Bilibili AI Playlist Classifier</h1>
 
-專為 **YouTube 播放清單** 與 **Bilibili（B站）收藏夾** 設計的雙平台智慧管理 Chrome 擴充功能（Manifest V3）。支援自動向下滾動與跨頁翻頁擷取完整影片清單（標題、UP主/頻道、時長、連結、BV號/影片ID），透過 **Google Gemini 3.6 Flash** 或 **OpenAI GPT-4o mini** 依自訂標籤進行智慧語意歸類，輸出視覺化分類報告，並支援一鍵複製 Markdown 與匯出 JSON / CSV。
+<p align="center">
+  <strong>Chrome Manifest V3 Extension for Auto-Scraping, LLM Batch Classification &amp; Native Playlist Creation</strong><br />
+  專為 YouTube 播放清單與 Bilibili 收藏夾打造的 AI 智慧批次分類與一鍵建單擴充功能
+</p>
 
-GitHub 儲存庫：[https://github.com/Uyen666/YoutubePlaylistManager](https://github.com/Uyen666/YoutubePlaylistManager)
+<p align="center">
+  <img src="https://img.shields.io/badge/Chrome%20Extension-Manifest%20V3-4285F4.svg?style=flat-square&logo=googlechrome&logoColor=white" alt="Manifest V3" />
+  <img src="https://img.shields.io/badge/Platform-YouTube%20%7C%20Bilibili-FF0000.svg?style=flat-square" alt="YouTube and Bilibili" />
+  <img src="https://img.shields.io/badge/AI-Gemini%20%7C%20OpenAI-FF6F00.svg?style=flat-square" alt="Gemini and OpenAI" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-brightgreen.svg?style=flat-square" alt="MIT License" /></a>
+</p>
+
+<p align="center">
+  <a href="#-english">English</a> · <a href="#-繁體中文">繁體中文</a> · <a href="#️-安裝方式-chrome-開發者模式">Install</a>
+</p>
 
 ---
+
+## 🇺🇸 English
+
+### Overview
+
+**YouTube & Bilibili AI Playlist Classifier** (`YoutubePlaylistManager`) is a privacy-first **Chrome Manifest V3** extension that automatically scrolls and scrapes large playlists (500–2,000+ videos), classifies items into custom categories using **Google Gemini** or **OpenAI**, and lets you export or directly create native playlists on both platforms.
+
+- **Dual-Platform Adapter Architecture**: Supports YouTube playlists (`/playlist`, `/watch?...&list=`) and Bilibili favorite folders / medialists with randomized anti-rate-limit paging delays.
+- **75-Video Batch LLM Engine**: Minimizes API requests and handles quota limits gracefully with live cooldown countdowns and automatic retries.
+- **One-Click Native Playlist Creation**: Creates real YouTube playlists (Innertube API + `SAPISIDHASH`) or Bilibili favorite folders (`bili_jct` CSRF) per category, with instant per-video manual recategorization.
+- **0-Token Pure Scraping & Re-Import**: Background Service Worker extraction with desktop notifications, plus Markdown / JSON / CSV export and 0-token JSON/CSV re-import.
+- **Local-Only Keys**: API keys stay strictly inside `chrome.storage.local`.
+
+### Quick Install (Chrome Developer Mode)
+
+1. Clone this repository: `git clone https://github.com/Uyen666/YoutubePlaylistManager.git`
+2. Open `chrome://extensions/` and enable **Developer mode**.
+3. Click **Load unpacked** and select the cloned folder containing `manifest.json`.
+
+---
+
+## 🇹🇼 繁體中文
+
+專為 **YouTube 播放清單** 與 **Bilibili（B站）收藏夾** 設計的雙平台智慧管理 Chrome 擴充功能（Manifest V3）。支援自動滾動與跨頁擷取完整影片清單，透過 **Google Gemini** 或 **OpenAI** 依自訂標籤進行批次語意歸類，並支援一鍵建立原生播放清單／收藏夾與多格式匯出。
 
 ## ✨ 核心特色
 
