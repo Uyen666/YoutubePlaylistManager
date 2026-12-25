@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Uyen666/YoutubePlaylistManager/releases/latest"><img src="https://img.shields.io/github/v/release/Uyen666/YoutubePlaylistManager?style=flat-square&color=2ea043&label=Download" alt="Latest Release" /></a>
   <img src="https://img.shields.io/badge/Chrome%20Extension-Manifest%20V3-4285F4.svg?style=flat-square&logo=googlechrome&logoColor=white" alt="Manifest V3" />
   <img src="https://img.shields.io/badge/Platform-YouTube%20%7C%20Bilibili-FF0000.svg?style=flat-square" alt="YouTube and Bilibili" />
   <img src="https://img.shields.io/badge/AI-Gemini%20%7C%20OpenAI-FF6F00.svg?style=flat-square" alt="Gemini and OpenAI" />
@@ -17,7 +18,11 @@
 </p>
 
 <p align="center">
-  <a href="#-english">English</a> · <a href="#-繁體中文">繁體中文</a> · <a href="#️-安裝方式-chrome-開發者模式">Install</a>
+  <a href="#-english">English</a> · <a href="#-繁體中文">繁體中文</a> · <a href="https://github.com/Uyen666/YoutubePlaylistManager/releases/latest"><strong>⬇ Download ZIP / 下載安裝包</strong></a>
+</p>
+
+<p align="center">
+  <img src="assets/screenshot.png" alt="YouTube & Bilibili AI Playlist Classifier Popup UI" width="380" />
 </p>
 
 ---
